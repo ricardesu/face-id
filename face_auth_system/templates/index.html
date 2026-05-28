@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Adaptive FaceAuth University System</title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+    <div class="top-strip">
+        <span>QAR</span><span>O'ZB</span><span>РУС</span><span>ENG</span>
+        <span class="ms-auto">+998 61 222-49-10</span>
+    </div>
+    <div class="brand-row">
+        <div>
+            <p class="eyebrow mb-1">Nukus State Technical University</p>
+            <h1>Adaptive FaceAuth University System</h1>
+        </div>
+        <a class="btn btn-primary" href="/login">Face ID вход</a>
+    </div>
+    <nav class="portal-tabs">
+        <a href="#news">Yangiliklar</a>
+        <a href="#structure">Tuzilma</a>
+        <a href="#activity">Faoliyat</a>
+        <a href="#admission">Abiturientga</a>
+        <a href="#students">Talabalarga</a>
+        <a href="#services">Interaktiv xizmatlar</a>
+        <a href="/admin">Admin</a>
+    </nav>
+</header>
+
+<main class="app-shell">
+    <section class="portal-hero">
+        <div class="hero-copy">
+            <p class="eyebrow">Face ID по данным удостоверения личности</p>
+            <h2>Биометрический доступ к университетским сервисам</h2>
+            <p class="lead">Администратор выдает логин и пароль по серии паспорта студента. Пользователь активирует Face ID через камеру и входит без загрузки фотографий.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+                <a class="btn btn-primary btn-lg" href="/enroll">Активировать Face ID</a>
+                <a class="btn btn-outline-light btn-lg" href="/login">Войти в кабинет</a>
+            </div>
+        </div>
+        <div class="status-panel">
+            <div class="scan-frame">
+                <div class="scan-line"></div>
+                <div class="face-mark">ID</div>
+            </div>
+            <div class="metric-row"><span>Engine</span><strong>MediaPipe Face Mesh</strong></div>
+            <div class="metric-row"><span>Identity key</span><strong>Passport series</strong></div>
+        </div>
+    </section>
+
+    <section class="service-grid" id="services">
+        <a class="service-tile" href="/login"><strong>HEMIS Face ID</strong><span>Единый вход в кабинет</span></a>
+        <a class="service-tile" href="/enroll"><strong>Face ID activation</strong><span>Привязка лица по паспорту</span></a>
+        <a class="service-tile" href="/admin"><strong>Admin panel</strong><span>Выдача логинов и паролей</span></a>
+        <a class="service-tile" href="#admission"><strong>Qabul-2026</strong><span>Приемная комиссия</span></a>
+    </section>
+
+    <section class="content-grid">
+        <div class="panel" id="news">
+            <h3>Университетские новости</h3>
+            <article class="news-item">
+                <span>08 May, 2026</span>
+                <strong>Запущен MVP Face ID авторизации для локального тестирования.</strong>
+            </article>
+            <article class="news-item">
+                <span>05 May, 2026</span>
+                <strong>Интерактивные сервисы переводятся на единую учетную запись.</strong>
+            </article>
+        </div>
+        <div class="panel" id="structure">
+            <h3>Разделы портала</h3>
+            <div class="link-list">
+                <a id="activity">Faoliyat</a>
+                <a id="admission">Abiturientga</a>
+                <a id="students">Talabalarga</a>
+                <a>Tadqiqotchiga</a>
+                <a>Masofaviy ta'lim tizimi</a>
+                <a>Korruptsiyasiz soha</a>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

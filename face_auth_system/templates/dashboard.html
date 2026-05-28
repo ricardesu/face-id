@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | FaceAuth</title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+<main class="app-shell narrow">
+    <nav class="top-nav">
+        <a href="/">FaceAuth</a>
+        <a href="/login">Новый вход</a>
+        <a href="/admin">Админ</a>
+    </nav>
+    <section class="panel success-panel">
+        <p class="eyebrow">Доступ разрешен</p>
+        <h1>Здравствуйте, {{ user.fullname }}</h1>
+        <div class="info-list">
+            <div><span>Роль</span><strong>{{ user.role }}</strong></div>
+            <div><span>Серия паспорта</span><strong>{{ user.passport_series }}</strong></div>
+            <div><span>Логин</span><strong>{{ user.login }}</strong></div>
+            <div><span>ID пользователя</span><strong>{{ user.id }}</strong></div>
+            <div>
+                <span>Дата и время входа UTC</span>
+                <strong>{{ latest_log.login_time.strftime("%Y-%m-%d %H:%M:%S") if latest_log else "нет данных" }}</strong>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

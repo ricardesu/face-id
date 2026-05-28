@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Face ID вход | FaceAuth</title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+<main class="app-shell">
+    <nav class="top-nav">
+        <a href="/">FaceAuth</a>
+        <a href="/enroll">Активация Face ID</a>
+        <a href="/admin">Админ-панель</a>
+    </nav>
+    {% if enrolled %}
+    <div class="alert alert-success">Face ID привязан. Теперь можно войти по данным удостоверения и лицу.</div>
+    {% endif %}
+    <section class="auth-layout">
+        <div class="panel">
+            <h1>Вход по Face ID</h1>
+            <div class="vstack gap-3">
+                <input class="form-control" id="passportSeries" placeholder="Серия паспорта: AA1234567" autocomplete="username">
+                <input class="form-control" id="login" placeholder="Логин, выданный админом">
+                <input class="form-control" id="password" type="password" placeholder="Пароль">
+                <button class="btn btn-outline-light" id="startCamera" type="button">Включить камеру</button>
+                <button class="btn btn-primary btn-lg" id="captureFrame" type="button" data-mode="login">Войти по лицу</button>
+            </div>
+        </div>
+        <div class="panel">
+            <h1>Камера</h1>
+            <div class="camera-box">
+                <video id="video" autoplay playsinline muted></video>
+                <canvas id="canvas" class="d-none"></canvas>
+            </div>
+            <p class="small-note mt-3">Снимок используется только для сравнения с Face ID шаблоном, привязанным к серии паспорта.</p>
+        </div>
+    </section>
+    <div id="loginStatus" class="status-message"></div>
+</main>
+<script src="/static/js/camera.js"></script>
+</body>
+</html>

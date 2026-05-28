@@ -1,0 +1,9 @@
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+backend/face_auth.db
+*.pyc
+__pycache__/
+.env
+server.out.log
+server.err.log
